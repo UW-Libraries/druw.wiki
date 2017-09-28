@@ -1,5 +1,5 @@
 # Git Development Workflow
-The master of this document lives at: https://bitbucket.org/uwlib/druw/wiki/Git_Workflow_and_Notes
+The master of this document lives at: https://github.com/UW-Libraries/druw/wiki/Git_Workflow_and_Notes
 
 ## Configure your identity 
 
@@ -12,7 +12,7 @@ Vagrant will set up a generic identity for your commits, so you'll want to chang
 
 1. Fork [uwlib/druw](https://github.com/UW-Libraries/druw). You do this from the `…` menu. 
 2. Clone _your_ fork: 
-    * `git clone git@bitbucket.org:<yourusername>/druw.git`
+    * `git clone git@github.com:<yourusername>/druw.git`
 3. Checkout a new branch with a name indicative of what you will be working on:
     * `git checkout -b <branchname>`
     
@@ -27,12 +27,12 @@ Do what you came to do…
 2. `git commit` or `git commit -m "Descriptive commit message"`
 3. `git push origin <branchname>`
 
-## Rebase from upstream master (uwlib/druw) & Create pull request
-When ready to add commits to main repo, make sure your forked branch is in sync with the main master before creating a pull request on uwlib/druw
+## Rebase from upstream master (UW-Libraries/druw) & Create pull request
+When ready to add commits to main repo, make sure your forked branch is in sync with the main master before creating a pull request on UW-Libraries/druw
 
 1. `git checkout master`
-2. If you haven't previously, add uwlib/druw as an additional remote repo for pulls:
-    * `git remote add upstream git@bitbucket.org:uwlib/druw.git`
+2. If you haven't previously, add UW-Libraries/druw as an additional remote repo for pulls:
+    * `git remote add upstream git@github.com:UW-Libraries/druw.git`
 
     You only have to do this the first time you rebase a given clone.
 
