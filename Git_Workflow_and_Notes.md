@@ -1,5 +1,7 @@
 # Git Development Workflow
-The master of this document lives at: https://github.com/UW-Libraries/druw/wiki/Git_Workflow_and_Notes
+The master of this document lives at: 
+
+https://github.com/UW-Libraries/druw/wiki/Git_Workflow_and_Notes
 
 ## Configure your identity 
 
