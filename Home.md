@@ -6,7 +6,7 @@
  - [Trello board](https://trello.com/b/nwpiHhlZ/druw)
 ## Development
  - [Setting up a Dev VM for Hyrax](/uwlib/druw/wiki/Setting up a Dev VM for Hyrax/)
- - [Installing the Hydra Role Management Gem and Creating Admins](/uwlib/druw/wiki/Installing the Hydra Role Management Gem and Creating Admins)
+ - [Installing the Hydra Role Management Gem and Creating Admins](/UW-Libraries/druw/wiki/Installing-the-Hydra-Role-Management-Gem-and-Creating-Admins)
  - OLD: Setting up a [development or demo instance](https://bitbucket.org/uwlib/druw/overview)
  - [[Git Workflow and Notes]]
  - Working with [[VirtualBox Snapshots]]
