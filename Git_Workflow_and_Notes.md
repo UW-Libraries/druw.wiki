@@ -10,7 +10,7 @@ Vagrant will set up a generic identity for your commits, so you'll want to chang
 
 ## Fork main repo and create a branch*
 
-1. Fork [uwlib/druw](https://bitbucket.org/uwlib/druw). You do this from the `…` menu. 
+1. Fork [uwlib/druw](https://github.com/UW-Libraries/druw). You do this from the `…` menu. 
 2. Clone _your_ fork: 
     * `git clone git@bitbucket.org:<yourusername>/druw.git`
 3. Checkout a new branch with a name indicative of what you will be working on:
