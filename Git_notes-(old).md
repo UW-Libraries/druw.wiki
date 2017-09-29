@@ -1,0 +1,1 @@
+This page has moved. Please see: [Git_Workflow_and_Notes](/UW-Libraries/druw/wiki/Git_Workflow_and_Notes)
