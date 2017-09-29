@@ -1,7 +1,7 @@
 # Druw documents
 
 ## Development
- - [Setting up a Dev VM for Hyrax](/uwlib/druw/wiki/Setting up a Dev VM for Hyrax/)
+ - [Setting up a Dev VM for Hyrax](/UW-Libraries/druw/wiki/Setting-up-a-Dev-VM-for-Hyrax)
  - [Installing the Hydra Role Management Gem and Creating Admins](/UW-Libraries/druw/wiki/Installing-the-Hydra-Role-Management-Gem-and-Creating-Admins)
  - OLD: Setting up a [development or demo instance](https://bitbucket.org/uwlib/druw/overview)
  - [[Git Workflow and Notes]]
