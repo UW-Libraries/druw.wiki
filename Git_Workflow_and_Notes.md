@@ -10,12 +10,11 @@ Vagrant will set up a generic identity for your commits, so you'll want to chang
 1. Set your user name: `git config --global user.name "Jane Doe"`
 2. Set your e-mail: `git config --global user.email jane.doe@grave.edu`
 
-## Fork main repo and create a branch*
+## Clone main repo and create a branch*
 
-1. Fork [uwlib/druw](https://github.com/UW-Libraries/druw). You do this from the `…` menu. 
-2. Clone _your_ fork: 
-    * `git clone git@github.com:<yourusername>/druw.git`
-3. Checkout a new branch with a name indicative of what you will be working on:
+1. Clone repo: 
+    * `git clone git@github.com:UW-Libraries/druw.git`
+2. Checkout a new branch with a name indicative of what you will be working on:
     * `git checkout -b <branchname>`
     
     Note: One will often name a branch partly after its issue # on github/bitbucket.  like: `git checkout -b 23_fix_widgets` so when I work on my commit message, i can do: "Add widget frobulation strategy to fix widget behavior. Fixes #23" which on github (and maybe on bitbucket?) will autoclose the referenced issue #.
@@ -30,6 +29,7 @@ Do what you came to do…
 3. `git push origin <branchname>`
 
 ## Rebase from upstream master (UW-Libraries/druw) & Create pull request
+### This needs to be updated for our post-fork world
 When ready to add commits to main repo, make sure your forked branch is in sync with the main master before creating a pull request on UW-Libraries/druw
 
 1. `git checkout master`
