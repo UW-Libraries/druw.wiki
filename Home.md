@@ -4,7 +4,7 @@
  - [Setting up a Dev VM for Hyrax](/UW-Libraries/druw/wiki/Setting-up-a-Dev-VM-for-Hyrax)
  - [Installing the Hydra Role Management Gem and Creating Admins](/UW-Libraries/druw/wiki/Installing-the-Hydra-Role-Management-Gem-and-Creating-Admins)
  - OLD: Setting up a [development or demo instance](https://bitbucket.org/uwlib/druw/overview)
- - [[Git Workflow and Notes]]
+ - [Git Workflow and Notes](https://github.com/UW-Libraries/druw/wiki/Git_Workflow_and_Notes)
  - Working with [[VirtualBox Snapshots]]
  - [[Configuring browse-everything gem clients]]
  - [Adding metadata](/uwlib/druw/wiki/metadata/)
